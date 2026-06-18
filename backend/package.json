@@ -1,0 +1,37 @@
+{
+  "name": "blood-bank-system",
+  "version": "2.0.0",
+  "description": "A complete Blood Bank Management System with JWT authentication, real-time inventory tracking, and emergency request handling.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "db:init": "node scripts/initDb.js"
+  },
+  "keywords": [
+    "blood-bank",
+    "donor-management",
+    "inventory-tracking",
+    "emergency-requests",
+    "nodejs",
+    "mysql",
+    "express",
+    "jwt"
+  ],
+  "author": "Sania Kumari G",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
